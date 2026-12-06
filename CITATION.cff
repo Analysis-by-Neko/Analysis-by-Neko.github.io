@@ -6,6 +6,7 @@ authors:
   - name: "Neko"
 date-released: 2026-12-06
 version: "1.0.0-preprint"
+doi: "10.5281/zenodo.24907682"
 license: CC-BY-4.0
 url: "https://Analysis-by-Neko.github.io/methodology-preprint.html"
 repository-code: "https://github.com/Analysis-by-Neko/Analysis-by-Neko.github.io"
