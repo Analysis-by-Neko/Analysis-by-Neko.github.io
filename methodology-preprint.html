@@ -206,6 +206,35 @@
   .preprint-footer a:hover {
     text-decoration: underline;
   }
+  @page {
+    size: A4;
+    margin: 2.5cm 2cm;
+  }
+
+  @media print {
+    body {
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    .preprint-section:first-of-type,
+    .abstract-box {
+      margin-top: 1.25rem;
+    }
+    h2, h3 {
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .table-wrapper,
+    .apa-references li {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  }    
 </style>
 
 <section id="background" class="preprint-section" aria-labelledby="background-heading">
