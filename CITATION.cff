@@ -1,16 +1,27 @@
 cff-version: 1.2.0
 message: "If you use this working paper or anthropometric methodology, please cite it as below."
-type: report
+type: dataset
 title: "Calibrated Five-Pillar Facial Anthropometry: Parameter Dimensionality Reduction, Optical Calibration, and Cross-Cultural Perceptual Alignment"
 authors:
-  - name: "Neko"
+  - family-names: "Neko"
 date-released: 2026-12-06
 version: "1.0.0-preprint"
 doi: "10.5281/zenodo.24907682"
 license: CC-BY-4.0
 url: "https://Analysis-by-Neko.github.io/methodology-preprint.html"
 repository-code: "https://github.com/Analysis-by-Neko/Analysis-by-Neko.github.io"
+preferred-citation:
+  type: report
+  title: "Calibrated Five-Pillar Facial Anthropometry: Parameter Dimensionality Reduction, Optical Calibration and Cross-Cultural Perceptual Alignment"
+  authors:
+    - family-names: "Neko"
+  date-released: 2026-12-06
+  doi: "10.5281/zenodo.24907682"
+  url: "https://Analysis-by-Neko.github.io/methodology-preprint.html"
 references:
   - type: dataset
     title: "Calibrated Five-Pillar Facial Anthropometry Dataset"
+    authors:
+      - family-names: "Neko"
     doi: "10.5281/zenodo.24729665"
+
