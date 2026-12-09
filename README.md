@@ -1,15 +1,15 @@
 # Calibrated Five-Pillar Facial Anthropometry
 
 [![Dataset & Series DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24729665.svg)](https://doi.org/10.5281/zenodo.24729665)
-[![Methodology Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24907682.svg)](https://doi.org/10.5281/zenodo.24907682)
+[![Methodology Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25023618.svg)](https://doi.org/10.5281/zenodo.25023618)
 [![License: CC BY 4.0](https://shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-An open-access research repository investigating automated facial geometry scoring systems, parameter dimensionality reduction, 2D photographic artefact calibration, and cross-cultural perceptual alignment across a 40-subject benchmark dataset of South Korean film and television entertainers.
+An open-access research repository investigating automated facial geometry scoring systems, parameter dimensionality reduction, 2D photographic artefact calibration and cross-cultural perceptual alignment across a 40-subject benchmark dataset of South Korean film and television actors. By evaluating macro-structural geometry while stripping away industry halo effects, fandom narratives and repeated-exposure conditioning—and explicitly excluding subjective preferences and clinical biomechanical metrics—the framework sheds light on why unconditioned human perception can often diverge from popular media presentation.
 
 * **Live Web Portal:** [https://Analysis-by-Neko.github.io](https://Analysis-by-Neko.github.io)
 * **Wikiversity Research Project:** [Calibrated Five-Pillar Facial Anthropometry](https://wikiversity.org/wiki/Calibrated_Five-Pillar_Facial_Anthropometry)
 * **Permanent Zenodo Dataset & Series Archive:** [DOI: 10.5281/zenodo.24729665](https://doi.org/10.5281/zenodo.24729665)
-* **Permanent Zenodo Methodology Preprint:** [DOI: 10.5281/zenodo.24907682](https://doi.org/10.5281/zenodo.24907682)
+* **Permanent Zenodo Methodology Preprint:** [DOI: 10.5281/zenodo.25023618](https://doi.org/10.5281/zenodo.25023618)
 
 ---
 
@@ -27,7 +27,7 @@ An open-access research repository investigating automated facial geometry scori
 
 ## Methodology Summary
 
-The research evaluates facial geometry across five macro-structural pillars scored on a 0–10 scale, utilizing a hybrid human–AI auditing protocol. Full methodological details, dataset archives, and citation formats are available via the official repository and Zenodo links above.
+The research evaluates facial geometry across five macro-structural pillars scored on a 0–10 scale using an unweighted arithmetic mean (20% per pillar) as an anti-overfitting baseline. Across the 40-subject benchmark, Song Kang (9.15), Won Bin (9.13) and Cha Eun-woo (9.11) rank highest, with Song Kang remaining fixed at #1 and Won Bin and Cha Eun-woo remaining within the Top 3 across all literature-weighted sensitivity models. Full methodological details, dataset archives and citation formats are available via the canonical reports and Zenodo links above.
 
 ---
 
