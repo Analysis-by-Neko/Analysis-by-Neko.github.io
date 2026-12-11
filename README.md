@@ -22,6 +22,7 @@ An open-access research repository investigating automated facial geometry scori
 | `clinical-vs-perceptual.html` | **Part 2 — Clinical Cephalometrics vs. Perceptual Appeal** | [View Part 2]([https://analysis-by-neko.github.io/clinical-vs-perceptual.html]) |
 | `visual-archetype-branding.html` | **Part 3 — Visual Archetype Branding vs. Organic Moniker Acquisition** | [View Part 3]([https://analysis-by-neko.github.io/visual-archetype-branding.html]) |
 | `expanded-benchmarks.html` | **Part 4 — Expanded 40-Celebrity Master Benchmarks** | [View Part 4]([https://analysis-by-neko.github.io/expanded-benchmarks.html]) |
+| **Part 5: Cross-Cultural & Sex-Invariant Validation** | Out-of-sample audit of 9 global icons (Hedy Lamarr, Peak Alain Delon, Monica Bellucci, Prime Henry Cavill, William Franklyn-Miller, Francisco Lachowski, Louis Partridge, Angelina Jolie) vs. Aishwarya Rai as a historic media-framing inflation benchmark. | [HTML Report](https://analysis-by-neko.github.io/cross-cultural-validation.html) &bull; [DOI: 10.5281/zenodo.25105509](https://doi.org/10.5281/zenodo.25105509) |
 
 ---
 
