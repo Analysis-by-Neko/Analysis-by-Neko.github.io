@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 5: Cross-Cultural &amp; Sex-Invariant Validation | Calibrated Five-Pillar Facial Anthropometry</title>
+  <meta name="description" content="Out-of-sample cross-cultural and sex-invariant validation of the Calibrated Five-Pillar Facial Anthropometry framework across nine international icons: Hedy Lamarr (9.18), Peak Alain Delon (9.17), Monica Bellucci (9.16), Prime Henry Cavill (9.14), William Franklyn-Miller (9.10), Francisco Lachowski (9.08), Louis Partridge (9.03), Angelina Jolie (8.90) and Aishwarya Rai (8.75) as a historic media-framing inflation benchmark.">
+  <meta name="author" content="Neko (Analysis-by-Neko)">
+  <link rel="canonical" href="https://analysis-by-neko.github.io/cross-cultural-validation.html">
+
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Part 5: Cross-Cultural & Sex-Invariant Validation — Calibrated Five-Pillar Facial Anthropometry">
+  <meta property="og:description" content="Out-of-sample audit of Hedy Lamarr, Alain Delon, Monica Bellucci, Henry Cavill, William Franklyn-Miller, Francisco Lachowski, Louis Partridge, Angelina Jolie and Aishwarya Rai.">
+  <meta property="og:url" content="https://analysis-by-neko.github.io/cross-cultural-validation.html">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Part 5: Cross-Cultural and Sex-Invariant Validation of Calibrated Five-Pillar Facial Anthropometry",
+    "alternativeHeadline": "Out-of-Sample Calibration Audit of Convergent Global Icons vs. Media-Framing Inflation",
+    "author": {
+      "@type": "Person",
+      "name": "Neko"
+    },
+    "datePublished": "2026-12-11",
+    "dateModified": "2026-12-11",
+    "license": "https://creativecommons.org/licenses/by/4.0",
+    "isPartOf": {
+      "@type": "CreativeWorkSeries",
+      "name": "Calibrated Five-Pillar Facial Anthropometry",
+      "url": "https://analysis-by-neko.github.io"
+    },
+    "about": [
+      "Facial Anthropometry",
+      "Cross-Cultural Attractiveness Perception",
+      "Media Framing and Halo Effect",
+      "Photogrammetric Calibration"
+    ],
+    "description": "Out-of-sample cross-cultural and sex-invariant validation of the Calibrated Five-Pillar Facial Anthropometry framework evaluating Hedy Lamarr (9.18), Peak Alain Delon (9.17), Monica Bellucci (9.16), Prime Henry Cavill (9.14), William Franklyn-Miller (9.10), Francisco Lachowski (9.08), Louis Partridge (9.03), Angelina Jolie (8.90) and Aishwarya Rai (8.75) as a historic media-framing inflation benchmark.",
+        "url": "https://analysis-by-neko.github.io/cross-cultural-validation.html",
+        "sameAs": "https://doi.org/10.5281/zenodo.25105509"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #1f2328;
+      --muted-text: #57606a;
+      --border-color: #d0d7de;
+      --accent-color: #0969da;
+      --card-bg: #f6f8fa;
+      --highlight-bg: #eef6ff;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-color);
+      background-color: var(--bg-color);
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    header.report-header {
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .series-badge {
+      display: inline-block;
+      background-color: var(--highlight-bg);
+      color: var(--accent-color);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      border: 1px solid #b6e3ff;
+      margin-bottom: 0.6rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      margin: 0.25rem 0 0.75rem;
+    }
+
+    .meta-bar {
+      font-size: 0.9rem;
+      color: var(--muted-text);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+    }
+
+    .meta-bar a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+
+    .meta-bar a:hover {
+      text-decoration: underline;
+    }
+
+    nav.series-nav {
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      padding: 0.85rem 1rem;
+      margin-bottom: 2rem;
+      font-size: 0.9rem;
+    }
+
+    nav.series-nav strong {
+      display: block;
+      margin-bottom: 0.35rem;
+      color: var(--text-color);
+    }
+
+    nav.series-nav a {
+      color: var(--accent-color);
+      text-decoration: none;
+      margin-right: 1rem;
+      display: inline-block;
+    }
+
+    nav.series-nav a:hover {
+      text-decoration: underline;
+    }
+
+    nav.series-nav a.active {
+      font-weight: 700;
+      color: var(--text-color);
+      text-decoration: underline;
+    }
+
+    .abstract-box {
+      background-color: var(--card-bg);
+      border-left: 4px solid var(--accent-color);
+      padding: 1.15rem 1.35rem;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 2rem;
+    }
+
+    .abstract-box h2 {
+      margin-top: 0;
+      font-size: 1.15rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 2.25rem;
+      margin-bottom: 0.85rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      margin-top: 1.65rem;
+      margin-bottom: 0.6rem;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 1.25rem 0 1.75rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border-color);
+      padding: 0.65rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: var(--card-bg);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    tr.convergent-row {
+      background-color: #f8fbff;
+    }
+
+    tr.halo-contrast-row {
+      background-color: #fffdf5;
+    }
+
+    .callout-card {
+      background-color: var(--highlight-bg);
+      border: 1px solid #b6e3ff;
+      border-radius: 6px;
+      padding: 1.1rem 1.25rem;
+      margin: 1.5rem 0;
+    }
+
+    .callout-card.contrast-alert {
+      background-color: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .callout-card h4 {
+      margin: 0 0 0.5rem;
+      font-size: 1.02rem;
+    }
+
+    ul, ol {
+      margin-top: 0;
+      margin-bottom: 1.15rem;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    footer.report-footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-color);
+      font-size: 0.88rem;
+      color: var(--muted-text);
+    }
+
+    footer.report-footer a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header class="report-header">
+    <span class="series-badge">Calibrated Five-Pillar Facial Anthropometry &bull; Part 5</span>
+    <h1>Cross-Cultural &amp; Sex-Invariant Validation: Convergent Global Icons vs. Historic Media-Framing Inflation</h1>
+    <div class="meta-bar">
+      <span><strong>Author:</strong> Neko</span>
+      <span><strong>Published:</strong> December 11, 2026</span>
+      <span><strong>Dataset Archive:</strong> <a href="https://doi.org/10.5281/zenodo.24729665" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24729665</a></span>
+      <span><strong>Preprint Archive:</strong> <a href="https://doi.org/10.5281/zenodo.25105509" target="_blank" rel="noopener">DOI: 10.5281/zenodo.25105509</a></span>
+    </div>
+  </header>
+
+  <nav class="series-nav" aria-label="Series Navigation">
+    <strong>Research Series Navigation:</strong>
+    <a href="https://analysis-by-neko.github.io">Part 1: Calibrated 5-Pillar Geometry</a>
+    <a href="https://analysis-by-neko.github.io/methodology-preprint.html">Part 1 Supplement: IMRaD Preprint</a>
+    <a href="https://analysis-by-neko.github.io/clinical-vs-perceptual.html">Part 2: Clinical vs. Perceptual</a>
+    <a href="https://analysis-by-neko.github.io/visual-archetype-branding.html">Part 3: Visual Archetype Branding</a>
+    <a href="https://analysis-by-neko.github.io/expanded-benchmarks.html">Part 4: 40-Celebrity Benchmarks</a>
+    <a href="https://analysis-by-neko.github.io/cross-cultural-validation.html" class="active">Part 5: Cross-Cultural Validation</a>
+  </nav>
+
+  <section class="abstract-box" aria-labelledby="abstract-heading">
+    <h2 id="abstract-heading">Abstract</h2>
+    <p>To verify that the <strong>Calibrated Five-Pillar Facial Anthropometry</strong> framework generalises beyond East Asian male cohorts without region- or sex-specific hyperparameter retuning, this out-of-sample validation audits nine internationally prominent benchmark figures across Classical Hollywood, European cinema, fashion modeling and global pageantry: <strong>Hedy Lamarr (9.18)</strong>, <strong>Peak Alain Delon (9.17)</strong>, <strong>Monica Bellucci (9.16)</strong>, <strong>Prime Henry Cavill (9.14)</strong>, <strong>William Franklyn-Miller (9.10)</strong>, <strong>Francisco Lachowski (9.08)</strong>, <strong>Louis Partridge (9.03)</strong>, <strong>Angelina Jolie (8.90)</strong> and <strong>Aishwarya Rai (8.75)</strong>. By evaluating macro-structural geometry while stripping away industry halo effects, fandom narratives and repeated-exposure conditioning&mdash;and explicitly excluding subjective preferences and clinical biomechanical metrics&mdash;the audit demonstrates that convergent global icons cluster tightly at the <strong>9.14&ndash;9.18</strong> ceiling alongside South Korean benchmark leader <strong>Song Kang (9.15)</strong>, whereas Aishwarya Rai serves as a textbook empirical case of historic media-framing inflation driven by single-trait contrast halo amplification.</p>
+  </section>
+
+  <section id="rationale">
+    <h2>1. Out-of-Sample Validation Rationale</h2>
+    <p>A common critique of region-specific anthropometric benchmarks is that scoring thresholds may inadvertently encode local aesthetic norms or sex-specific dimorphism biases. Testing the exact same unweighted five-pillar protocol (20% equal arithmetic weight across <em>Calibrated Bilateral Symmetry</em>, <em>Vertical Facial Thirds</em>, <em>Eye Separation Ratio</em>, <em>Forward Jaw &amp; Chin Projection</em> and <em>Natural Feature Contrast</em>) on an independent nine-subject international cohort provides three direct empirical controls:</p>
+    <ul>
+      <li><strong>Cross-Cultural &amp; Sex Invariance:</strong> Evaluates whether European/Western female benchmarks (<strong>Hedy Lamarr</strong>, <strong>Monica Bellucci</strong>, <strong>Angelina Jolie</strong>) and male benchmarks (<strong>Peak Alain Delon</strong>, <strong>Prime Henry Cavill</strong>, <strong>William Franklyn-Miller</strong>, <strong>Francisco Lachowski</strong>, <strong>Louis Partridge</strong>) converge on the same composite ceiling as the 40-subject South Korean benchmark cohort.</li>
+      <li><strong>Reconciliation of Algorithmic Under-Rating:</strong> Demonstrates how removing noisy micro-parameters (such as fWHR, IPD-midface scaling and volatile jaw-angle deviations) resolves systematic under-scoring in automated raters like FaceIQ Labs (e.g., Prime Henry Cavill scoring 8.0&ndash;8.3 on FaceIQ Labs vs. <strong>9.14</strong> calibrated).</li>
+      <li><strong>Audit of Media-Framing Inflation:</strong> Contrasts convergent multi-pillar icons against <strong>Aishwarya Rai (8.75)</strong>, demonstrating how global pageant branding and rare light-iris contrast trigger single-trait halo amplification (Dion et al., 1972) despite measurable lower-third, sagittal and interpupillary trade-offs.</li>
+    </ul>
+  </section>
+
+  <section id="benchmark-table">
+    <h2>2. Nine-Subject Cross-Cultural Calibrated Benchmark Table</h2>
+    <p>All subjects were audited exclusively from neutral-expression, diffused-light portraits photographed at medium-telephoto focal lengths (&ge;85 mm equivalent) to eliminate wide-angle midface distortion, harsh studio key-light shadows and cosmetic/grooming artefacts.</p>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Subject &amp; Cohort Role</th>
+            <th>Symmetry<br>(20%)</th>
+            <th>Vertical Thirds<br>(20%)</th>
+            <th>ES Ratio<br>(20%)</th>
+            <th>Jaw / Chin<br>(20%)</th>
+            <th>Feature Contrast<br>(20%)</th>
+            <th>Composite<br>Mean</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="convergent-row">
+            <td><strong>Hedy Lamarr</strong><br><small>Classical Hollywood Convergent Benchmark (Female)</small></td>
+            <td>9.35</td>
+            <td>9.30</td>
+            <td>9.00</td>
+            <td>8.90</td>
+            <td>9.35</td>
+            <td><strong>9.18</strong></td>
+          </tr>
+          <tr class="convergent-row">
+            <td><strong>Peak Alain Delon</strong><br><small>1960s European Convergent Benchmark (Male)</small></td>
+            <td>9.25</td>
+            <td>9.20</td>
+            <td>9.05</td>
+            <td>9.15</td>
+            <td>9.20</td>
+            <td><strong>9.17</strong></td>
+          </tr>
+          <tr class="convergent-row">
+            <td><strong>Monica Bellucci</strong><br><small>Modern European Convergent Control (Female)</small></td>
+            <td>9.35</td>
+            <td>9.40</td>
+            <td>8.95</td>
+            <td>8.85</td>
+            <td>9.25</td>
+            <td><strong>9.16</strong></td>
+          </tr>
+          <tr class="convergent-row">
+            <td><strong>Prime Henry Cavill</strong><br><small>British Dimorphic-Configural Benchmark (Male)</small></td>
+            <td>9.20</td>
+            <td>9.15</td>
+            <td>9.00</td>
+            <td>9.25</td>
+            <td>9.10</td>
+            <td><strong>9.14</strong></td>
+          </tr>
+          <tr>
+            <td><strong>William Franklyn-Miller</strong><br><small>Convergent Viral/Adult Consensus Control (Male)</small></td>
+            <td>9.15</td>
+            <td>9.10</td>
+            <td>9.05</td>
+            <td>8.95</td>
+            <td>9.25</td>
+            <td><strong>9.10</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Francisco Lachowski</strong><br><small>Youthful Configural Control &mdash; fWHR-Filtered (Male)</small></td>
+            <td>9.10</td>
+            <td>9.15</td>
+            <td>9.20</td>
+            <td>8.95</td>
+            <td>9.00</td>
+            <td><strong>9.08</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Louis Partridge</strong><br><small>Neotenous-Sculptural Control &mdash; fWHR/IPD-Filtered (Male)</small></td>
+            <td>8.95</td>
+            <td>9.10</td>
+            <td>9.05</td>
+            <td>8.80</td>
+            <td>9.25</td>
+            <td><strong>9.03</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Angelina Jolie</strong><br><small>Western Dimorphic &amp; Sagittal-Contrast Archetype (Female)</small></td>
+            <td>8.85</td>
+            <td>8.75</td>
+            <td>8.45</td>
+            <td>9.15</td>
+            <td>9.30</td>
+            <td><strong>8.90</strong></td>
+          </tr>
+          <tr class="halo-contrast-row">
+            <td><strong>Aishwarya Rai</strong><br><small>Historic Media-Framing &amp; Single-Trait Halo Case (Female)</small></td>
+            <td>8.90</td>
+            <td>8.55</td>
+            <td>8.35</td>
+            <td>8.35</td>
+            <td>9.60</td>
+            <td><strong>8.75</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="case-studies">
+    <h2>3. Key Diagnostic Case Studies</h2>
+
+    <h3>3.1 Convergent Multi-Pillar Ceiling (9.14&ndash;9.18) vs. South Korean Benchmarks</h3>
+    <p>Across distinct historical periods, photographic formats and ancestries, the top convergent subjects&mdash;<strong>Hedy Lamarr (9.18)</strong>, <strong>Peak Alain Delon (9.17)</strong>, <strong>Monica Bellucci (9.16)</strong>, <strong>Song Kang (9.15)</strong>, <strong>Prime Henry Cavill (9.14)</strong> and <strong>Won Bin (9.13)</strong>&mdash;cluster within a narrow <strong>0.05-point band</strong>. Rather than scoring uniformly near 9.0+ on every secondary parameter (for example, Song Kang trades lower sagittal projection at 8.17 for ceiling spatial ratios), every subject in this ceiling tier is anchored by simultaneous strength in <strong>Vertical Facial Thirds (9.05&ndash;10.00)</strong> and <strong>Calibrated Bilateral Symmetry (9.07&ndash;9.35)</strong>, confirming that frontal vertical equilibrium and bilateral alignment serve as the primary structural foundation of cross-cultural perceptual consensus.</p>
+    <div class="callout-card">
+      <h4>3.2 Algorithmic Overfitting Audit: Prime Henry Cavill (9.14 Calibrated vs. 8.0&ndash;8.3 FaceIQ Labs)</h4>
+      <p>Automated multi-landmark systems routinely misclassify Prime Henry Cavill due to hypersensitive micro-angle penalties. On FaceIQ Labs, Cavill&rsquo;s main profile scores <strong>8.3 / 10</strong> (Harmony 7.5 vs. Angularity 9.6) and his <em>2011 Prime</em> entry drops to <strong>8.0 / 10</strong> due to volatile sub-metrics such as <em>Deviation of IAA &amp; JFA</em> (1.1), <em>Jaw Frontal Angle</em> (3.2) and <em>Lower Third Proportion</em> (3.9)&mdash;while a separate <em>Buzzcut</em> entry collapses to <strong>6.2 / 10</strong> because single-angle glabella/nasion convexity metrics fail under varied hairline framing. Removing those noisy micro-angles in favour of the five calibrated macro-pillars reconciles his score to <strong>9.14 / 10.00</strong>, aligning quantitative anthropometry with global human perception.</p>
+    </div>
+
+    <h3>3.3 Youthful Configural Controls: Franklyn-Miller (9.10), Lachowski (9.08) &amp; Partridge (9.03)</h3>
+    <p>Raw Western landmark raters frequently penalize younger, slimmer-jawed male archetypes for lower facial width-to-height ratio (fWHR) and softer gonial flare. Removing fWHR and IPD-midface scaling penalties&mdash;variables shown in meta-analyses to reflect perceived dominance rather than attractiveness (Geniole et al., 2015; Stirrat &amp; Perrett, 2010)&mdash;reveals strong configural harmony across <strong>William Franklyn-Miller (9.10)</strong>, <strong>Francisco Lachowski (9.08)</strong> and <strong>Louis Partridge (9.03)</strong>, placing them directly alongside <strong>Cha Eun-woo (9.11)</strong> and <strong>Kim Taehyung (9.04)</strong> from the South Korean cohort.</p>
+
+    <div class="callout-card contrast-alert">
+      <h4>3.4 Historic Media-Framing Inflation Case: Aishwarya Rai (8.75 Composite)</h4>
+      <p>Following her Miss World 1994 victory, international entertainment press routinely framed Aishwarya Rai under absolute superlatives (&ldquo;the most beautiful woman in the world&rdquo;). Calibrated five-pillar decomposition isolates why media consensus diverged from macro-structural geometry:</p>
+      <ul>
+        <li><strong>Single-Trait Contrast Halo (9.60 Feature Contrast):</strong> Rare light blue-green irises framed by dark lashes, brows and hair generate an extraordinary periorbital contrast anchor (Russell, 2009), triggering a classic cognitive halo effect (Dion et al., 1972) in which observers generalise one high-salience feature to the entire craniofacial scaffold.</li>
+        <li><strong>Underlying Structural Trade-Offs (8.35&ndash;8.55):</strong> Evaluated without contouring makeup or upward camera angles, her lower facial third is noticeably compact relative to the midface and forehead (<strong>Vertical Thirds: 8.55</strong>), her interpupillary spacing sits wider than the ~45.7%&ndash;46.8% optimal configural window (<strong>ES Ratio: 8.35</strong>) and her mandibular profile shows softer forward projection relative to the Frankfort Horizontal Plane (<strong>Jaw/Chin: 8.35</strong>).</li>
+        <li><strong>Weighting Invariance:</strong> Even under Model B (elevating Natural Feature Contrast to 25%), Rai&rsquo;s composite rises only to <strong>8.79</strong>, remaining well below convergent benchmarks such as Monica Bellucci (<strong>9.19</strong>) and Hedy Lamarr (<strong>9.21</strong>), as well as Western dimorphic-contrast benchmark Angelina Jolie (<strong>8.90</strong>).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="references">
+    <h2>4. Peer-Reviewed References</h2>
+    <ol>
+      <li>Dion, K., Berscheid, E., &amp; Walster, E. (1972). What is beautiful is good. <em>Journal of Personality and Social Psychology</em>, 24(3), 285&ndash;290. https://doi.org</li>
+      <li>Geniole, S. N., Denson, T. F., Dixson, B. J., Carr&eacute;, J. M., &amp; McCormick, C. M. (2015). Evidence from meta-analyses of the facial width-to-height ratio as an evolved cue of threat. <em>PLOS ONE</em>, 10(7), e0132726. https://doi.org</li>
+      <li>Pallett, P. M., Link, S., &amp; Lee, K. (2010). New &ldquo;golden&rdquo; ratios for facial beauty. <em>Vision Research</em>, 50(2), 149&ndash;154. https://doi.org</li>
+      <li>Rhodes, G. (2006). The evolutionary psychology of facial beauty. <em>Annual Review of Psychology</em>, 57, 199&ndash;226. https://doi.org</li>
+      <li>Russell, R. (2009). A sex difference in facial contrast and its exaggeration by cosmetics. <em>Perception</em>, 38(8), 1211&ndash;1219. https://doi.org</li>
+      <li>Stirrat, M., &amp; Perrett, D. I. (2010). Valid facial cues to cooperation and trust: Male facial width and trustworthiness. <em>Psychological Science</em>, 21(3), 349&ndash;354. https://doi.org</li>
+      <li>Zajonc, R. B. (1968). Attitudinal effects of mere exposure. <em>Journal of Personality and Social Psychology</em>, 9(2, Pt. 2), 1&ndash;27. https://doi.org</li>
+    </ol>
+  </section>
+
+  <footer class="report-footer">
+    <p><strong>Canonical Resource &amp; Licensing:</strong> Published under <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Primary project documentation available on <a href="https://en.wikiversity.org/wiki/Calibrated_Five-Pillar_Facial_Anthropometry" target="_blank" rel="noopener">Wikiversity</a> and archived on Zenodo (<a href="https://doi.org/10.5281/zenodo.24729665" target="_blank" rel="noopener">10.5281/zenodo.24729665</a> &bull; <a href="https://doi.org/10.5281/zenodo.25105509" target="_blank" rel="noopener">10.5281/zenodo.25105509</a>).</p>
+  </footer>
+</main>
+</body>
+</html>
