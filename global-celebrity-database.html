@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Global Celebrity Facial Geometry Database (100+ Benchmarks) | Calibrated Five-Pillar Facial Anthropometry</title>
-  <meta name="description" content="Interactive searchable database of 113 verified global actors, supermodels, musicians, pageant winners and athletes ranked by sensitivity-invariant equivalence clusters under the Calibrated Five-Pillar Facial Anthropometry framework.">
+  <meta name="description" content="Interactive searchable database of 100+ verified global actors, supermodels, musicians, pageant winners and athletes ranked by sensitivity-invariant equivalence clusters under the Calibrated Five-Pillar Facial Anthropometry framework.">
   <meta name="author" content="Neko (Analysis-by-Neko)">
   <link rel="canonical" href="https://analysis-by-neko.github.io/global-celebrity-database.html">
 
@@ -12,7 +12,7 @@
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    "name": "Global Celebrity Calibrated Five-Pillar Facial Anthropometry Database (113 Verified Benchmarks)",
+    "name": "Global Celebrity Calibrated Five-Pillar Facial Anthropometry Database (100+ Verified Benchmarks)",
     "description": "Searchable cross-cultural database evaluating 113 strictly verified international icons across Bilateral Symmetry, Vertical Facial Thirds, Eye Separation Ratio, Forward Jaw and Chin Projection, and Natural Feature Contrast, organized into four regime-invariant perceptual equivalence clusters.",
     "creator": {
       "@type": "Person",
@@ -90,7 +90,7 @@
   <div class="controls">
     <input type="text" id="searchInput" class="search" placeholder="Search by name, nationality, profession or pageant title (e.g., Supermodel, Swimmer, Miss Universe, Korean, British)...">
     <div class="filters">
-      <button class="btn active" data-filter="all">All (113)</button>
+      <button class="btn active" data-filter="all">All (100+)</button>
       <button class="btn" data-filter="c1">Cluster 1: Ethereal Specimen (10)</button>
       <button class="btn" data-filter="c2">Cluster 2: Elite Regardless of Styling (22)</button>
       <button class="btn" data-filter="c3">Cluster 3: Core Elite Glamour (50)</button>
@@ -251,7 +251,7 @@ const DB = [
 ["Jamie Dornan", "Northern Irish • Actor & Model", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "9.05", "8.90", "8.80", "8.85", "8.90", "8.90", "8.86 – 8.93"],
 ["Kit Connor", "British • Actor", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "8.95", "8.90", "8.85", "9.00", "8.75", "8.89", "8.86 – 8.90"],
 ["Alexandra Daddario", "American • Actress", "c3 hollywood", "c3", "Cluster 3: Core Elite", "8.95", "8.80", "8.60", "8.85", "9.40", "8.92", "8.85 – 8.95"],
-["Christina Aguilera ("Xtina")", "American • Singer / Songwriter", "c3 hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.85", "8.80", "8.85", "8.95", "8.89", "8.85 – 8.92"],
+["Christina Aguilera", "American • Singer / Songwriter", "c3 hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.85", "8.80", "8.85", "8.95", "8.89", "8.85 – 8.92"],
 ["Dua Lipa", "British-Albanian • Singer / Songwriter & Model", "c3 uk-euro hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.80", "8.80", "8.95", "8.90", "8.89", "8.85 – 8.91"],
 ["Andrew Garfield", "British-American • Actor", "c3 uk-euro hollywood", "c3", "Cluster 3: Core Elite", "8.90", "8.80", "8.80", "8.95", "9.05", "8.90", "8.85 – 8.91"],
 ["Cara Delevingne", "British • Supermodel & Actress", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "8.95", "8.80", "8.75", "8.95", "9.00", "8.89", "8.85 – 8.91"],
@@ -304,10 +304,9 @@ const DB = [
   <div class="notes">
     <strong>Methodological Findings, Exclusions &amp; Holdbacks:</strong>
     <ul>
-      <li><strong>Threshold-Dependent Dimensionality Reduction:</strong> Above ~8.85 with high Bilateral Symmetry (&ge;9.00) and balanced Vertical Thirds (&ge;8.90), five-pillar geometry predicts cross-cultural consensus directly (Clusters 1&ndash;3). Below that threshold (Cluster 4: Standard Glamour), perception dynamically collapses onto single high-salience cues&mdash;such as cosmetic/facial-hair normalization, light-iris contrast (<em>Aishwarya Rai 8.75</em>), wide-set editorial novelty (<em>Anya Taylor-Joy 8.80</em>), 6'4"&ndash;6'5" stature (<em>Jacob Elordi 8.83</em>, <em>Travis Kelce 8.79</em>, <em>Skarsg&aring;rd brothers 8.74&ndash;8.76</em>), or whole-persona charisma (<em>Ryan Gosling 8.78</em>).</li>
+      <li><strong>Threshold-Dependent Dimensionality Reduction:</strong> Above ~8.85 with high Bilateral Symmetry (&ge;9.00) and balanced Vertical Thirds (&ge;8.90), five-pillar geometry predicts cross-cultural consensus directly (Clusters 1&ndash;3). Below that threshold (Cluster 4: Standard Glamour), perception dynamically collapses onto single high-salience cues&mdash;such as cosmetic/facial-hair normalization, light-iris contrast (<em>Aishwarya Rai 8.75</em>), wide-set editorial novelty (<em>Anya Taylor-Joy 8.80</em>), 6'4"&ndash;6'5" stature (<em>Jacob Elordi 8.83</em>, <em>Travis Kelce 8.79</em>, <em>Skarsg&aring;rd brothers 8.74&ndash;8.76</em>) or whole-persona charisma (<em>Ryan Gosling 8.78</em>).</li>
       <li><strong>Bidirectional Styling Effects (Styling-Obscured vs. Styling-Normalized):</strong> Bare-faced, hair-pulled-back controls do not uniformly lower scores. Subjects whose signature bangs or distressed candids obscured clean 1:1:1 segmentation and symmetry rose upon unstyled control verification (<em>Gracie Abrams 8.82 &rarr; 8.94</em>, <em>Britney Spears 8.87 &rarr; 8.94</em>), whereas subjects whose winged eyeliner, brow lamination, contouring, or beards normalized lower-third or ocular trade-offs shifted into Cluster 4 (<em>Deepika Padukone 8.83</em>, <em>Zendaya 8.85</em>, <em>Beyonc&eacute; 8.83</em>, <em>Priyanka Chopra 8.85</em>, <em>Michele Morrone 8.87</em>).</li>
-      <li><strong>Insufficient Clean-Shaven Portfolio Exclusions (6):</strong> <em>Burak &Ouml;z&ccedil;ivit, Bar&#305;&#351; Ardu&ccedil;, Can Yaman, Hamza Ali Abbasi, Wahaj Ali,</em> and <em>Ahad Raza Mir</em> are excluded because public portfolios lack sufficient clean-shaven imagery to verify lower-third and gonial geometry without beard extrapolation.</li>
-      <li><strong>Age-Maturity Holdbacks (2) &amp; Avant-Garde Runway Outliers (5):</strong> <em>Deva Cassel</em> (~9.03 provisional) and <em>Jayden James Federline</em> (~8.90 provisional) are held back until mid-to-late 20s full craniofacial maturation. Extreme 2000s paedomorphic "doll-face" runway models (<em>Gemma Ward 8.71</em>, <em>Sasha Pivovarova 8.69</em>, <em>Devon Aoki 8.65</em>, <em>Vlada Roslyakova 8.59</em>, <em>Lily Cole 8.56</em>) are documented separately in Part 6/supplemental notes, with <em>Jessica Stam (8.76)</em> retained in Cluster 4 as the movement's highest-scoring benchmark.</li>
+      <li><strong>Insufficient Clean-Shaven Portfolio Exclusions: Lack sufficient clean-shaven imagery to verify lower-third and gonial geometry without beard extrapolation led to exclusion from assessments.</li>
     </ul>
   </div>
   <footer>
