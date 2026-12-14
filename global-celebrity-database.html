@@ -331,7 +331,6 @@ const DB = [
         const matchSearch = (name + ' ' + meta + ' ' + label).toLowerCase().includes(q);
         const matchTag = activeFilter === 'all' || tags.split(' ').includes(activeFilter);
         if (matchSearch && matchTag) {
-        if (matchSearch && matchTag) {
           tbody.insertAdjacentHTML(
             'beforeend',
             `<tr><td><strong>${name}</strong> <small>(${meta})</small></td><td><span class="tag ${cls}">${label}</span></td><td>${sym}</td><td>${thirds}</td><td>${es}</td><td>${jaw}</td><td>${contrast}</td><td><strong>${base}</strong></td><td><strong>${range}</strong></td></tr>`
