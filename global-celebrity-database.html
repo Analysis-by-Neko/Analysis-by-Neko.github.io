@@ -146,6 +146,7 @@ const DB = [
   ["Song Weilong", "Chinese • Actor & Model", "c2 asia", "c2", "Cluster 2: Styling-Invariant", "9.10", "9.05", "8.90", "9.25", "9.25", "9.11", "9.09 – 9.13"],
   ["Peak Johnny Depp", "American • Actor", "c2 hollywood", "c2", "Cluster 2: Styling-Invariant", "9.15", "9.05", "8.95", "9.20", "9.20", "9.11", "9.09 – 9.12"],
   ["Imaan Hammam", "Dutch-Moroccan • Supermodel", "c2 uk-euro", "c2", "Cluster 2: Styling-Invariant", "9.20", "9.10", "8.95", "9.10", "9.15", "9.10", "9.09 – 9.12"],
+  
   { banner: "CLUSTER 3: CORE ELITE GLAMOUR (8.79 – 9.11 RANGE • 55 BENCHMARKS)", cid: "c3" },
   ["Hrithik Roshan", "Indian • Actor", "c2 asia", "c2", "Cluster 2: Styling-Invariant", "9.15", "8.95", "8.85", "9.30", "9.30", "9.11", "9.08 – 9.12"],
   ["Francisco Lachowski", "Brazilian • Supermodel", "c2 hollywood", "c2", "Cluster 2: Styling-Invariant", "9.10", "9.15", "9.20", "8.95", "9.00", "9.08", "9.08 – 9.11"],
@@ -331,9 +332,6 @@ const DB = [
       if (item.banner) {
         if (q === '' && (activeFilter === 'all' || activeFilter === item.cid)) {
           tbody.insertAdjacentHTML('beforeend', `<tr class="banner"><td colspan="9">${item.banner}</td></tr>`);
-             } else if (item.subbanner) {
-        if (q === '' && (activeFilter === 'all' || activeFilter === item.cid)) {
-          tbody.insertAdjacentHTML('beforeend', `<tr class="sub-banner"><td colspan="9">${item.subbanner}</td></tr>`);
         }
       } else {
         const [name, meta, tags, cls, label, sym, thirds, es, jaw, contrast, base, range] = item;
