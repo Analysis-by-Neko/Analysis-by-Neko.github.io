@@ -108,7 +108,7 @@
   <div class="wrap">
     <table id="celebTable">
       <thead>
-        <tr><th>Name, Nationality &amp; Primary Profession</th><th>Perceptual Cluster</th><th>Sym</th><th>Thirds</th><th>ES</th><th>Jaw/Chin</th><th>Contrast</th><th>Baseline</th><th>Sensitivity Range</th></tr>
+        <tr><th>Name, Nationality &amp; Primary Profession</th><th>Perceptual Cluster</th><th>Sym</th><th>Thirds</th><th>ES</th><th>Jaw</th><th>Contrast</th><th>Baseline</th><th>Sensitivity Range</th></tr>
       </thead>
       <tbody id="tableBody"></tbody>
     </table>
@@ -334,13 +334,13 @@ const DB = [
           tbody.insertAdjacentHTML('beforeend', `<tr class="banner"><td colspan="9">${item.banner}</td></tr>`);
         }
       } else {
-        const [name, meta, tags, cls, label, sym, thirds, es, jaw, contrast, base, range] = item;
+        const [name, meta, tags, cls, label, Sym, Thirds, ES, Jaw, Contrast, base, range] = item;
         const matchSearch = (name + ' ' + meta + ' ' + label).toLowerCase().includes(q);
         const matchTag = activeFilter === 'all' || tags.split(' ').includes(activeFilter);
         if (matchSearch && matchTag) {
           tbody.insertAdjacentHTML(
             'beforeend',
-            `<tr><td><strong>${name}</strong> <small>(${meta})</small></td><td><span class="tag ${cls}">${label}</span></td><td>${sym}</td><td>${thirds}</td><td>${es}</td><td>${jaw}</td><td>${contrast}</td><td><strong>${base}</strong></td><td><strong>${range}</strong></td></tr>`
+            `<tr><td><strong>${name}</strong> <small>(${meta})</small></td><td><span class="tag ${cls}">${label}</span></td><td>${Sym}</td><td>${Thirds}</td><td>${ES}</td><td>${Jaw}</td><td>${Contrast}</td><td><strong>${base}</strong></td><td><strong>${range}</strong></td></tr>`
           );
         }
       }
@@ -356,6 +356,32 @@ const DB = [
       renderTable();
     });
   });
+  // Recalculate exact Baseline & Sensitivity Range (Models A, B, C) directly on the data array
+const getClusterRank = (c) => {
+  const s = String(c);
+  if (s.includes("1")) return 1;
+  if (s.includes("2")) return 2;
+  if (s.includes("3")) return 3;
+  return 4;
+};
+celebrities.forEach((item) => {
+  const { sym, thirds, es, jaw, contrast } = item;
+  const baseline = (Sym + Thirds + ES + Jaw + Contrast) / 5;
+  const modelA = 0.25 * Thirds + 0.25 * ES + 0.20 * Contrast + 0.15 * Sym + 0.15 * Jaw;
+  const modelB = 0.25 * Thirds + 0.25 * Contrast + 0.20 * ES + 0.15 * Sym + 0.15 * Jaw;
+  const modelC = 0.30 * Sym + 0.175 * (Thirds + ES + Jaw + Contrast);
+
+  item.baseline = Number(baseline.toFixed(2));
+  item._minScore = Number(Math.min(modelA, modelB, modelC).toFixed(2));
+  item._maxScore = Number(Math.max(modelA, modelB, modelC).toFixed(2));
+  item.range = `${item._minScore.toFixed(2)} – ${item._maxScore.toFixed(2)}`;
+});
+celebrities.sort((a, b) => {
+  const rankDiff = getClusterRank(a.cluster) - getClusterRank(b.cluster);
+  if (rankDiff !== 0) return rankDiff;
+  if (b._minScore !== a._minScore) return b._minScore - a._minScore;
+  return b.baseline - a.baseline;
+});
   renderTable();
 </script>
 </body>
