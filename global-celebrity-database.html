@@ -58,6 +58,40 @@
     .notes { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.25rem; font-size: 0.9rem; margin-bottom: 1.5rem; }
     footer { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: 0.88rem; color: var(--muted); }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Global Celebrity & Athlete Facial Geometry Database (100+ Assessed Benchmarks)",
+  "description": "Open-access biometric directory assessing 100+ global celebrities, models, musicians, and athletes from neutral, bare-faced, diffused-light portraits across five calibrated facial anthropometry pillars.",
+  "url": "https://analysis-by-neko.github.io/global-celebrity-database.html",
+  "version": "2026.12",
+  "dateModified": "2026-12-31",
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "creator": {
+    "@type": "Person",
+    "name": "Neko",
+    "alternateName": "Analysis by Neko"
+  },
+  "sameAs": [
+    "https://en.wikiversity.org/wiki/Calibrated_Five-Pillar_Facial_Anthropometry",
+    "https://doi.org/10.5281/zenodo.25023618",
+    "https://doi.org/10.5281/zenodo.25138943",
+    "https://doi.org/10.5281/zenodo.25105509",
+    "https://doi.org/10.5281/zenodo.24729665"
+  ],
+  "variableMeasured": [
+    "Calibrated Bilateral Symmetry",
+    "Vertical Facial Thirds",
+    "Eye Separation (ES) Ratio",
+    "Forward Jaw and Chin Projection",
+    "Natural Feature Contrast",
+    "Holistic Baseline Composite Score",
+    "Sensitivity Range (Models A-C)",
+    "Perceptual Equivalence Cluster"
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -256,7 +290,7 @@ const DB = [
   ["Angèle", "Belgian • Singer / Songwriter", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "9.05", "8.90", "8.85", "8.85", "8.85", "8.90", "8.88 – 8.93"],
   ["Pia Wurtzbach", "Filipino-German • Miss Universe 2015 & Actress", "c3 asia", "c3", "Cluster 3: Core Elite", "8.95", "8.85", "8.80", "8.95", "9.05", "8.92", "8.88 – 8.93"],
   ["Romee Strijd", "Dutch • Supermodel", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "9.00", "8.90", "8.85", "9.05", "8.75", "8.91", "8.88 – 8.92"],
-  ["Adele (Post-Weight Loss)", "British • Singer / Songwriter", "c3 uk-euro hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.90", "8.80", "8.95", "8.85", "8.90", "8.88 – 8.92"],
+  ["Adele", "British • Singer / Songwriter", "c3 uk-euro hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.90", "8.80", "8.95", "8.85", "8.90", "8.88 – 8.92"],
   ["Lucas Bergvall", "Swedish • International Footballer", "c3 uk-euro sports", "c3", "Cluster 3: Core Elite", "9.05", "9.00", "8.95", "8.85", "8.60", "8.89", "8.88 – 8.92"],
   ["Kim Seok-jin (Jin)", "South Korean • Singer & Vocalist", "c3 c3a asia", "c3", "Cluster 3: Core Elite", "8.90", "9.15", "8.85", "8.80", "8.75", "8.89", "8.89 – 8.90"],
   ["Peak Leonardo DiCaprio", "American • Actor", "c3 hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.90", "8.85", "8.90", "8.80", "8.89", "8.88 – 8.90"],
@@ -266,6 +300,8 @@ const DB = [
   ["Jamie Dornan", "Northern Irish • Actor & Model", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "9.05", "8.90", "8.80", "8.85", "8.90", "8.90", "8.86 – 8.93"],
   ["Kit Connor", "British • Actor", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "8.95", "8.90", "8.85", "9.00", "8.75", "8.89", "8.86 – 8.90"], 
   ["Christina Aguilera", "American • Singer / Songwriter", "c3 hollywood", "c3", "Cluster 3: Core Elite", "9.00", "8.85", "8.80", "8.85", "8.95", "8.89", "8.85 – 8.92"],
+  ["Drew Starkey", "American • Actor", "c3 c3a hollywood", "c3", "Cluster 3: Core Elite", "8.90", "8.95", "8.85", "8.95", "8.80", "8.89", "8.87 – 8.91"],
+  ["Harris Dickinson", "British • Actor", "c3 c3a uk", "c3", "Cluster 3: Core Elite", "8.90", "8.95", "8.85", "8.95", "8.75", "8.88", "8.86 – 8.90"],
   ["Joe Alwyn", "British • Actor & Model", "c3 uk-euro hollywood", "c3", "Cluster 3: Core Elite", "9.05", "8.95", "8.90", "8.85", "8.60", "8.87", "8.85 – 8.90"],
   ["Zara Larsson", "Swedish • Singer / Songwriter", "c3 uk-euro", "c3", "Cluster 3: Core Elite", "8.95", "8.85", "8.80", "8.95", "8.85", "8.88", "8.85 – 8.89"],
   ["Tom Holland", "British • Actor", "c3 uk-euro hollywood", "c3", "Cluster 3: Core Elite", "8.95", "8.85", "8.85", "8.80", "8.85", "8.86", "8.85 – 8.88"],
@@ -319,12 +355,13 @@ const DB = [
   ["Ryan Gosling", "Canadian • Actor", "c4 hollywood", "c4", "Cluster 4: Standard Glamour", "8.65", "8.75", "8.60", "9.10", "8.80", "8.78", "8.72 – 8.78"],
   ["Shin Min-a", "South Korean • Actress & Model", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.75", "8.80", "8.70", "8.75", "8.85", "8.77", "8.76 – 8.78"],
   ["Bill Skarsgård", "Swedish • Actor", "c4 uk-euro", "c4", "Cluster 4: Standard Glamour", "8.85", "8.65", "8.35", "9.00", "8.95", "8.76", "8.66 – 8.77"],
+  ["Jonathan Bailey", "British • Actor", "c4 uk", "c4", "Cluster 4: Standard Glamour", "8.75", "8.75", "8.70", "8.80", "8.80", "8.76", "8.74 – 8.77"],
+  ["Ranbir Kapoor", "Indian • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.70", "8.75", "8.65", "8.85", "8.85", "8.76", "8.74 – 8.77"],
   ["Jessica Stam", "Canadian • Supermodel / 2000s Doll-Face Leader", "c4 hollywood", "c4", "Cluster 4: Standard Glamour", "8.95", "8.70", "8.40", "8.75", "9.00", "8.76", "8.69 – 8.79"],
+  ["Aishwarya Rai", "Indian • Miss World 1994 & Actress", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.90", "8.55", "8.35", "8.35", "9.60", "8.75", "8.65 – 8.81"],
   ["Alexander Skarsgård", "Swedish • Actor", "c4 uk-euro", "c4", "Cluster 4: Standard Glamour", "8.90", "8.55", "8.65", "9.00", "8.60", "8.74", "8.68 – 8.76"],
   ["Sydney Sweeney", "American • Actress", "c4 hollywood", "c4", "Cluster 4: Standard Glamour", "8.80", "8.70", "8.55", "8.70", "8.85", "8.72", "8.68 – 8.75"],
   ["Lee Chae-min", "South Korean • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.60", "8.75", "8.65", "8.80", "8.75", "8.71", "8.70 – 8.71"],
-  ["Aishwarya Rai", "Indian • Miss World 1994 & Actress", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.90", "8.55", "8.35", "8.35", "9.60", "8.75", "8.65 – 8.81"],
-  ["Ranbir Kapoor", "Indian • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.70", "8.75", "8.65", "8.85", "8.85", "8.76", "8.74 – 8.77"],
   ["Ranveer Singh", "Indian • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.65", "8.75", "8.60", "8.65", "8.90", "8.71", "8.68 – 8.73"],
   ["Elle Fanning", "American • Actress", "c4 hollywood", "c4", "Cluster 4: Standard Glamour", "8.85", "8.70", "8.55", "8.75", "8.55", "8.68", "8.65 – 8.71"],
   ["Ananya Panday", "Indian • Actress", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.65", "8.75", "8.60", "8.60", "8.80", "8.68", "8.66 – 8.70"],
@@ -334,6 +371,7 @@ const DB = [
   ["Park Eun-bin", "South Korean • Actress", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.65", "8.75", "8.60", "8.60", "8.65", "8.65", "8.64 – 8.67"],
   ["Rowoon", "South Korean • Actor & Singer", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.55", "8.40", "8.50", "9.20", "8.50", "8.63", "8.59 – 8.64"],
   ["Kim Soo-hyun", "South Korean • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.75", "8.70", "8.55", "8.55", "8.55", "8.62", "8.62 – 8.64"],
+  ["Josh O'Connor", "British • Actor", "c4 uk", "c4", "Cluster 4: Standard Glamour", "8.45", "8.55", "8.50", "8.65", "8.65", "8.56", "8.53 – 8.58"],
   ["Kartik Aaryan", "Indian • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.40", "8.45", "8.35", "8.40", "8.60", "8.44", "8.41 – 8.46"],
   ["Byeon Woo-seok", "South Korean • Actor & Model", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.15", "8.60", "8.40", "8.50", "8.30", "8.39", "8.32 – 8.43"],
   ["Shah Rukh Khan", "Indian • Actor", "c4 asia", "c4", "Cluster 4: Standard Glamour", "8.15", "8.20", "8.20", "8.10", "8.60", "8.25", "8.20 – 8.28"]
